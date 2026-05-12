@@ -18,6 +18,8 @@ See https://github.com/f-ellison/ecom for a monolithic version of the applicatio
 - Gradle
 - Spring Boot
 - Spring Web
+- PostgreSQL 18
+- pgadmin
 - Docker
 - Lombok
 
@@ -34,5 +36,5 @@ git clone https://github.com/f-ellison/ecom-product
 ## Usage
 - Start the application
 - Use Postman to send requests.
-- Use the H2 console to interact with in memory database.
-    - http://localhost:8083/h2-console/
+- Use the pgadmin4 console to interact with in memory database.
+    - http://localhost:5050/browser
