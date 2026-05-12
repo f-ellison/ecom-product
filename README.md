@@ -28,7 +28,8 @@ See https://github.com/f-ellison/ecom for a monolithic version of the applicatio
 ```bash
 git clone https://github.com/f-ellison/ecom-product
 ```
-2. Run the application:
+2. Run database components. Suggested using docker-compose.yaml and 'docker compose up -d'
+3. Run the application:
 ```
 .\gradlew bootRun
 ```
