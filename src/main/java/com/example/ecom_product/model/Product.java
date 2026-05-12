@@ -1,4 +1,4 @@
-package com.example.ecom_product.models;
+package com.example.ecom_product.model;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;

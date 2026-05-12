@@ -16,7 +16,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.example.ecom_product.dto.ProductRequest;
 import com.example.ecom_product.dto.ProductResponse;
-import com.example.ecom_product.services.ProductService;
+import com.example.ecom_product.service.ProductService;
 
 import lombok.RequiredArgsConstructor;
 

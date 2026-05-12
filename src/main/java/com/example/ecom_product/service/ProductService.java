@@ -1,4 +1,4 @@
-package com.example.ecom_product.services;
+package com.example.ecom_product.service;
 
 import java.util.List;
 import java.util.Optional;
@@ -8,7 +8,7 @@ import org.springframework.stereotype.Service;
 
 import com.example.ecom_product.dto.ProductRequest;
 import com.example.ecom_product.dto.ProductResponse;
-import com.example.ecom_product.models.Product;
+import com.example.ecom_product.model.Product;
 import com.example.ecom_product.repository.ProductRepository;
 
 import lombok.RequiredArgsConstructor;
